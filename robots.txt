@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://beisekenovnail.github.io/sitemap.xml
