@@ -1,1 +1,1 @@
-Redirects to https://nailbeisekenov.github.io
+Redirects to https://nailbeisekenov.com
